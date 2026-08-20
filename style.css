@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+section {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+section .wrapper {
+  position: relative;
+}
+
+#passwordSection input {
+  width: 600px;
+  height: 45px;
+  border-radius: 25px;
+  border: 1px solid black;
+  padding-left: 30px;
+  font-size: 16px;
+  transform: translateY(-50%);
+}
+#passwordSection button {
+  border: none;
+  background-color: transparent;
+  position: absolute;
+  cursor: pointer;
+  top: -12%;
+  right: 10px;
+}
+.test {
+  background-color: aqua;
+  font-family: cursive;
+}
+
+#counter .wrapper {
+  display: flex;
+  width: 250px;
+}
